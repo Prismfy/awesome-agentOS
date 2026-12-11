@@ -42,6 +42,7 @@ Inspired by the [AgentOS](https://github.com/stars/Egv2/lists/agentos) list, thi
 | [livekit/agents](https://github.com/livekit/agents)                                       | Framework for building realtime voice AI agents with low-latency audio and video pipelines.                                                           | ![Stars](https://img.shields.io/github/stars/livekit/agents?style=flat-square)                    |
 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)                 | Adaptive AI agent platform built on the Hermes model family that evolves with usage.                                                                  | ![Stars](https://img.shields.io/github/stars/NousResearch/hermes-agent?style=flat-square)         |
 | [stepfun-ai/Step-3.5-Flash](https://github.com/stepfun-ai/Step-3.5-Flash)                 | Fast, sharp, and reliable agentic intelligence model optimized for speed and accuracy.                                                                | ![Stars](https://img.shields.io/github/stars/stepfun-ai/Step-3.5-Flash?style=flat-square)         |
+| [aai-labs/agent-barn](https://github.com/aai-labs/agent-barn) | Open-source (Apache-2.0) control plane that runs agent runtimes like Hermes and OpenClaw on your own Kubernetes cluster and records every conversation, tool call, log, and cost. | ![Stars](https://img.shields.io/github/stars/aai-labs/agent-barn?style=flat-square) |
 
 ## Web Agents & Browsing
 
@@ -210,3 +211,4 @@ Inspired by the [AgentOS](https://github.com/stars/Egv2/lists/agentos) list, thi
 ## Contributing
 
 Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTING.md) first.
+
